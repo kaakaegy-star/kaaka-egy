@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6e8cf">
+<title>كعكة | KAAKA</title>
+<style>
+:root{
+  --cream:#f6e8cf; --cream2:#fff4df; --red:#b20e0d; --red2:#8f0909;
+  --olive:#596d36; --brown:#552719; --gold:#d99b55;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--brown);font-family:Arial,Tahoma,sans-serif}
+main{
+  position:relative;isolation:isolate;overflow:hidden;
+  max-width:760px;min-height:100vh;margin:auto;padding:24px 18px 30px;
+  background:radial-gradient(ellipse at 50% 28%,#fff5e4 0%,var(--cream) 72%);
+}
+main:before,main:after{
+  content:"";position:absolute;z-index:-1;left:0;right:0;height:34px;
+  background:radial-gradient(circle at 25px -1px,var(--red) 25px,transparent 26px) repeat-x;
+  background-size:50px 35px;pointer-events:none;
+}
+main:before{top:0}
+main:after{bottom:0;transform:rotate(180deg)}
+header{text-align:center;padding:34px 0 22px}
+.brand{display:block;width:min(84%,440px);max-height:170px;object-fit:contain;margin:0 auto 8px}
+.slogan{display:block;width:min(88%,470px);max-height:92px;object-fit:contain;margin:8px auto 0}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;max-width:900px;margin:12px auto 28px}
+.tile{
+  position:relative;min-width:0;min-height:190px;padding:18px 10px 20px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;text-decoration:none;color:var(--cream2);
+  background:linear-gradient(150deg,#d01813 0%,var(--red) 52%,var(--red2) 100%);
+  border:3px solid #f8d9a8;border-radius:32px 32px 25px 25px;
+  box-shadow:0 5px 0 #d9a46c,0 10px 17px #6e2a1e35;
+  overflow:hidden;
+}
+.tile:after{
+  content:"";position:absolute;bottom:-2px;left:0;right:0;height:17px;
+  background:radial-gradient(circle at 12px 0,var(--cream) 12px,transparent 13px) repeat-x;
+  background-size:24px 18px;
+}
+.ico{font-size:44px;line-height:1.15;margin-bottom:9px;color:var(--cream2)}
+.tile strong{font-size:22px;line-height:1.35}
+.tile small{font-size:12px;letter-spacing:2px;font-weight:700;margin-top:6px;color:#ffe8c8}
+.pay .ico{font-size:34px;font-weight:900;letter-spacing:-2px}
+.pay .id{direction:ltr;font-size:12px;letter-spacing:0;background:var(--cream2);color:var(--brown);padding:6px 9px;border-radius:18px;margin-top:10px}
+.location{max-width:650px;margin:0 auto 17px;text-align:center;padding:8px 8px 14px;color:var(--brown)}
+.pin{font-size:30px;color:var(--red);display:block;margin-bottom:3px}
+.location strong{display:block;font-size:25px;margin-bottom:6px}
+.location span{font-size:19px;font-weight:700}
+.contacts{display:grid;grid-template-columns:1.15fr 1fr;gap:12px;max-width:650px;margin:0 auto}
+.contact{
+  display:flex;align-items:center;justify-content:center;gap:9px;min-height:66px;
+  padding:10px 12px;border-radius:40px;text-decoration:none;color:var(--cream2);
+  background:linear-gradient(150deg,#c91813,var(--red2));border:2px solid #f6d7a6;
+  box-shadow:0 4px 0 #d8a06a,0 8px 12px #6e2a1e25;font-weight:800;
+  direction:ltr;white-space:nowrap;
+}
+.contact .symbol{font-size:25px;line-height:1}
+.contact .number{font-size:clamp(15px,2.7vw,21px);letter-spacing:.3px}
+.whatsapp{color:#35d46a}
+footer{text-align:center;color:var(--olive);font-size:12px;margin:25px 0 12px}
+@media (min-width:650px) and (max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:901px){main{padding-left:32px;padding-right:32px}.tile{min-height:205px}}
+@media(max-width:420px){
+ main{padding-left:12px;padding-right:12px}
+ header{padding-top:30px}
+ .grid{gap:11px}
+ .tile{min-height:158px;padding:14px 7px 18px;border-radius:25px}
+ .ico{font-size:36px}
+ .tile strong{font-size:18px}
+ .tile small{font-size:10px}
+ .location strong{font-size:21px}
+ .location span{font-size:16px}
+ .contacts{grid-template-columns:1fr;gap:10px}
+ .contact{min-height:58px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img class="brand" src="assets/kaaka-logo.png" alt="شعار كعكة KAAKA">
+  <img class="slogan" src="assets/slogan-zi-ma-3amaltha-setti.png" alt="زي ما عملتها ستي">
+</header>
+
+<section class="grid" aria-label="روابط كعكة">
+  <a class="tile" href="assets/menu.pdf" target="_blank" rel="noopener">
+    <div class="ico" aria-hidden="true">▤</div>
+    <strong>المنيو</strong><small>MENU</small>
+  </a>
+  <a class="tile" href="https://g.page/r/CcsX5KwQEqPMEBM/review" target="_blank" rel="noopener">
+    <div class="ico" aria-hidden="true">☆</div>
+    <strong>قيّم تجربتك</strong><small>RATE US</small>
+  </a>
+  <a class="tile" href="https://www.instagram.com/kaaka.egy/" target="_blank" rel="noopener">
+    <div class="ico" aria-hidden="true">◎</div>
+    <strong>تابعنا على إنستغرام</strong><small>INSTAGRAM</small>
+  </a>
+  <a class="tile pay" href="https://ipn.eg/C/Q/esso9061/instapay?ISIGN=23052603MEUCIQCxx7loAGHUnqbytlcciJeifJjjtz340ZSfwpzIgLtH3gIgbo7QonN7aknNhxCqnH1/12tAUkNTeGqkK48CpFXVCSk=" target="_blank" rel="noopener">
+    <div class="ico" aria-hidden="true">»</div>
+    <strong>ادفع عن طريق InstaPay</strong><small>INSTA PAY · اضغط لفتح رابط الدفع</small>
+    <span class="id">esso9061@instapay</span>
+  </a>
+</section>
+
+<section class="location">
+  <span class="pin" aria-hidden="true">●</span>
+  <strong>المنيل – القاهرة</strong>
+  <span>137 شارع عبد العزيز آل سعود</span>
+</section>
+
+<section class="contacts" aria-label="التواصل">
+  <a class="contact" href="https://wa.me/201213336657" target="_blank" rel="noopener" aria-label="واتساب واتصال 01213336657">
+    <span class="symbol whatsapp">◉</span><span class="symbol">☎</span><span class="number">01213336657</span>
+  </a>
+  <a class="contact" href="tel:+20225313095" aria-label="اتصال بالخط الأرضي 0225313095">
+    <span class="symbol">☎</span><span class="number">0225313095</span>
+  </a>
+</section>
+<footer>كعكة · KAAKA</footer>
+</main>
+</body>
+</html>
