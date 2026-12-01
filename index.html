@@ -27,7 +27,7 @@ main:after{bottom:0;transform:rotate(180deg)}
 header{text-align:center;padding:34px 0 22px}
 .brand{display:block;width:min(84%,440px);max-height:170px;object-fit:contain;margin:0 auto 8px}
 .slogan{display:block;width:min(88%,470px);max-height:92px;object-fit:contain;margin:8px auto 0}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;max-width:900px;margin:12px auto 28px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:900px;margin:12px auto 28px}
 .tile{
   position:relative;min-width:0;min-height:190px;padding:18px 10px 20px;
   display:flex;flex-direction:column;align-items:center;justify-content:center;
@@ -46,7 +46,7 @@ header{text-align:center;padding:34px 0 22px}
 .tile strong{font-size:22px;line-height:1.35}
 .tile small{font-size:12px;letter-spacing:2px;font-weight:700;margin-top:6px;color:#ffe8c8}
 .pay .ico{font-size:34px;font-weight:900;letter-spacing:-2px}
-.pay .id{direction:ltr;font-size:12px;letter-spacing:0;background:var(--cream2);color:var(--brown);padding:6px 9px;border-radius:18px;margin-top:10px}
+.pay .id{direction:ltr;font-size:clamp(9px,2.6vw,12px);letter-spacing:0;background:var(--cream2);color:var(--brown);padding:6px 7px;border-radius:18px;margin-top:10px;max-width:100%;white-space:nowrap}
 .location{max-width:650px;margin:0 auto 17px;text-align:center;padding:8px 8px 14px;color:var(--brown)}
 .pin{font-size:30px;color:var(--red);display:block;margin-bottom:3px}
 .location strong{display:block;font-size:25px;margin-bottom:6px}
@@ -64,7 +64,7 @@ header{text-align:center;padding:34px 0 22px}
 .whatsapp{color:#35d46a}
 footer{text-align:center;color:var(--olive);font-size:12px;margin:25px 0 12px}
 @media (min-width:650px) and (max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(min-width:901px){main{padding-left:32px;padding-right:32px}.tile{min-height:205px}}
+@media(min-width:901px){main{padding-left:32px;padding-right:32px}.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.tile{min-height:205px}}
 @media(max-width:420px){
  main{padding-left:12px;padding-right:12px}
  header{padding-top:30px}
@@ -83,12 +83,12 @@ footer{text-align:center;color:var(--olive);font-size:12px;margin:25px 0 12px}
 <body>
 <main>
 <header>
-  <img class="brand" src="assets/kaaka-logo.png" alt="شعار كعكة KAAKA">
-  <img class="slogan" src="assets/slogan-zi-ma-3amaltha-setti.png" alt="زي ما عملتها ستي">
+  <img class="brand" src="kaaka-logo.png" alt="شعار كعكة KAAKA">
+  <img class="slogan" src="slogan-zi-ma-3amaltha-setti.png" alt="زي ما عملتها ستي">
 </header>
 
 <section class="grid" aria-label="روابط كعكة">
-  <a class="tile" href="assets/menu.pdf" target="_blank" rel="noopener">
+  <a class="tile" href="menu.pdf" target="_blank" rel="noopener">
     <div class="ico" aria-hidden="true">▤</div>
     <strong>المنيو</strong><small>MENU</small>
   </a>
